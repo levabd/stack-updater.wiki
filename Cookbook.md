@@ -7,6 +7,7 @@ This is a list of user submitted Stack updater recipes. Each one contains a link
 [Npm](https://gist.github.com/levabd/3a0a72a92b80d8cee273c065a953cc20)|<ul><li>Node.js</li><li>Npm</li><li>Bower</li><li>Gulp</li></ul>|Debian-like|[Oleg Levitsky](https://github.com/levabd)
 [Rsync](https://gist.github.com/levabd/153441ea1cde8aed163a687a7cda6b8e)|Rsync|Debian-like|[Oleg Levitsky](https://github.com/levabd)
 [Supervisor](https://gist.github.com/levabd/6d18fa4f825c542f824896987522922c)|Supervisor|Debian-like|[Oleg Levitsky](https://github.com/levabd)
+[Memcached + PHP memcache](https://gist.github.com/levabd/f486aa853200692bdccdd1aa7b2d938f)|Memcached + PHP memcache|Debian-like|[Oleg Levitsky](https://github.com/levabd)
 
 If the recipe is in a gist file, you can use the following command ```python ./updater get GIST_ID```, and it will copy all the files in needed place. Be sure to check out the gist's README to see if you need to do any extra configuration.
 
